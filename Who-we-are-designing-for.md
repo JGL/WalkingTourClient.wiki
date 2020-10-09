@@ -1,6 +1,6 @@
 Personas are a slightly inperfect way to start to get at who we are designing for. They are archetypes and not to be confused with real people. They are a way to think through design towards something. Here we go.
 
-## Karl
+## Björn
 
 Karl is an retired tourist from Sweden that is new to Spain and a first time visitor. He has an iPhone 8 which they bought a couple of years ago on contract and are comfortable with a few key apps on the phone, namely the camera, notes and WhatsApp. He has some other apps installed but don't really use them.
 
