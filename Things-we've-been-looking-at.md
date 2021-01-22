@@ -1,3 +1,9 @@
+<https://www.nationalgallery.org.uk/visiting/apps>
+
+"To use Smartify in the Gallery, hold your smartphone up towards a painting and detailed information about the work will appear on-screen.
+
+You can also save paintings you have scanned to your smartphone into a personal digital collection which you can share with others signed up to the platform."
+
 <https://www.sciencemuseumgroup.org.uk/wp-content/uploads/2020/06/Time-Culture-Identity-Collaboration-guideline-A4-V6.pdf>
 <https://www.rca.ac.uk/more/staff/professor-naren-barfield/>
 
