@@ -1,3 +1,7 @@
+<https://www.emagine.ie/>
+
+"Through innovative storytelling, design, and technology we bring ideas to life for our clients. Collaboration drives our work. Attention to detail ensures incredible results."
+
 <https://www.nationalgallery.org.uk/visiting/apps>
 
 "To use Smartify in the Gallery, hold your smartphone up towards a painting and detailed information about the work will appear on-screen.
