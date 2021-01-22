@@ -1,3 +1,9 @@
+<https://www.storyfutures.com/>
+
+"Supporting innovation, R&D and training in immersive storytelling
+
+StoryFutures and StoryFutures Academy: The National Centre for Immersive Storytelling place innovative storytelling at the heart of next generation immersive technologies and experiences. Both initiatives are funded by the UK government."
+
 <https://gifting.digital/>
 
 "The GIFT Box is a result of the GIFT project – a research project funded by the EU’s Horizon 2020 research programme. The project brings together internationally renowned artists, designers, museum professionals and researchers to help museums create hybrid experiences: Experiences that combine the physical and digital to create personal encounters with cultural heritage. The project started in January 2017 and runs for three years, to December 2019."
