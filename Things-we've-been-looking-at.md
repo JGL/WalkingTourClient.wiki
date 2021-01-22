@@ -1,3 +1,8 @@
+<https://www.sciencemuseumgroup.org.uk/wp-content/uploads/2020/06/Time-Culture-Identity-Collaboration-guideline-A4-V6.pdf>
+<https://www.rca.ac.uk/more/staff/professor-naren-barfield/>
+
+"The report is an output from the international research collaboration ‘Time, Culture and Identity: The Co-Creation of Historical Research and Co-Development of Visitor Experience in China and the UK’. Funded by the Arts and Humanities Research Council and the Newton Fund, the project ran from 1 December 2018 to 30 April 2020."
+
 <https://www.sensecity.co/>
 
 "SENSEcity is a unique interactive experience that comes alive when an illustrated travel guide booklet and complimentary mobile application come together. They provide a curated city walk through which you can experience stories of the past in technology of the future. The first edition was launched in 2019 for the city of Glasgow."
