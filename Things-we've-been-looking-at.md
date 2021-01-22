@@ -27,3 +27,11 @@ Computer vision was incorporated (CoreML) to obtain gestural data from users’ 
 Pure Data (Pd) ‘patches’ were integrated using the embeddable library ‘libpd’. Unity C# scripts combined and communicated with CoreML values and data were parsed through the ‘libpd’ layer to Pd patches containing receiving objects. Interaction, animation and scale of the AR object parametrically drove synthesis in real-time
 
 Early testing indicated that immersive audio design coupled with gestural control does have a positive impact on engagement in the context of AR and contributes to bringing ‘modern collectibles’ to life  through invoking nostalgia."
+
+<https://beyondconference.org/posters/emily-godden/>
+
+Hacking environmental heritage with homebrew technologies and open source data to reclaim the Lost City
+Heritage hacked: working with people, place and Zombie Media to reclaim the Lost City
+More details
+
+Today Dunwich is small village on the Suffolk coast being absorbed by the North Sea. Now known as the Lost City most of Dunwich is underwater and much of its heritage is built on loss. In developing site-specific interactive narratives with tangible interfaces multimodal storytelling has the potential to create more meaningful and engaging ontological relationships with our environment. This research works to discover how to create connections between audiences and their environmental heritage without the need for using new technology which damages the environment.
