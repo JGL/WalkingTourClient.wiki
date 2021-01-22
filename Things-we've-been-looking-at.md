@@ -1,3 +1,11 @@
+<https://peripleo.pelagios.org>
+
+This is a map based search engine connected with heritage.
+
+<https://www.payscathare.org/les-applis>
+
+Mobile apps connected with "Cathar castles" in the eastern Pyrenees.
+
 <https://www.emagine.ie/>
 
 "Through innovative storytelling, design, and technology we bring ideas to life for our clients. Collaboration drives our work. Attention to detail ensures incredible results."
