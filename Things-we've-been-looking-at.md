@@ -1,3 +1,11 @@
+<https://www.sensecity.co/>
+
+"SENSEcity is a unique interactive experience that comes alive when an illustrated travel guide booklet and complimentary mobile application come together. They provide a curated city walk through which you can experience stories of the past in technology of the future. The first edition was launched in 2019 for the city of Glasgow."
+
+<https://pro.europeana.eu/event/cultural-heritage-in-3d>
+
+"This session introduces principles and tips for digitising cultural heritage in 3D, helping participants to gain an appreciation of quality and workflow in 3D, as well as an understanding of interoperability and sustainability."
+
 <https://calvium.com/place-experience-platform/>
 
 "The Place Experience Platform is designed for those entrusted with supporting the visitor economy.
