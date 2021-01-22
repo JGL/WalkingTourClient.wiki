@@ -1,3 +1,13 @@
+<https://gifting.digital/>
+
+"The GIFT Box is a result of the GIFT project – a research project funded by the EU’s Horizon 2020 research programme. The project brings together internationally renowned artists, designers, museum professionals and researchers to help museums create hybrid experiences: Experiences that combine the physical and digital to create personal encounters with cultural heritage. The project started in January 2017 and runs for three years, to December 2019."
+
+<https://gardenandgun.com/articles/fawn-weaver-the-whiskey-benefactor/>
+
+Yes you read that domain right, but it’s an interesting premise and story and one that would take place largely outside right?
+
+Also why not think about this walking tour platform in terms of these brand museums (ex. Guinness, Arsenal, etc.).
+
 <https://peripleo.pelagios.org>
 
 This is a map based search engine connected with heritage.
