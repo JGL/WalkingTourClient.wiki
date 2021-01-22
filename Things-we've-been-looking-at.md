@@ -11,3 +11,7 @@
 "Oct 10, 2018, by [Dean Jackson](https://twitter.com/grorgwork)
 
 Safari on iOS 12 supports viewing 3D models and allows you to see them in Augmented Reality (AR). Supported assets use the Universal Scene Description format, or USDZ, developed by Pixar."
+
+<https://cwervo.com/writing/quicklook-web/>
+
+"Everything I Know About Launching iOS AR Quick Look From The Web"
